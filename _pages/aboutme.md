@@ -28,6 +28,10 @@ Apart from my work on machine learning, I also develop projects on web technolog
 News
 ======
 
+<!-- * :tada: **<ins>October 2025,</ins>**  I started my Computer Science and Engineering Master's @[POLIMI](https://www.polimi.it/en)! -->
+
+<!-- * :tada: **<ins>May 2025,</ins>**  I am accepted to Erasmus Mundus Joint Master's Program ([EMJM Imaging](https://www.emjm-imaging.eu)) with scholarship! -->
+
 * :tada: **<ins>September 2024,</ins>**  [SplitOut](https://doi.org/10.1007/978-981-97-8016-7_6) is presented @CANS 2024 (Cambridge,UK)!
 
 * :tada: **<ins>June 2024,</ins>**  [SplitOut](https://arxiv.org/abs/2302.08618) is accepted to CANS 2024 (Cambridge,UK)!
