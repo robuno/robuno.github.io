@@ -11,6 +11,8 @@ citation: 'E. Erdogan, U. Teksen, M. S. Celiktenyildiz, A. Kupcu, and A. E. Cice
 
 Published in the proceedings of CANS 2024 (Cambridge, UK), first online on 29 September 2024.
 
+[Read the short blog post](/posts/2024/09/splitout/)
+
 [Read the paper at Springer](https://doi.org/10.1007/978-981-97-8016-7_6)
 
 [Download the preprint from arXiv](https://arxiv.org/abs/2302.08618)

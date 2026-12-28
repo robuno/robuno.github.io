@@ -11,5 +11,5 @@ tags:
   - pandas
 ---
 
-Topic Modeling for Bloomberg Quint News Dataset. Live plots and coherence score & perplexity metrics are also included!
+Generating titles from paper abstracts with an LLM fine-tuned using PEFT (LoRA).
 [Repo](https://github.com/robuno/Title-Generator-with-LLM-PEFT)

@@ -1,7 +1,7 @@
 ---
 title: 'Can a Brain Scan Tell Us Something About Autism?'
-date: 2026-12-28
-permalink: /posts/2026/12/abide-autism-brain-mri/
+date: 2026-06-17
+permalink: /posts/2026/06/abide-autism-brain-mri/
 excerpt: 'A plain-language summary of our applied statistics project on brain MRI scans.'
 tags:
   - statistics

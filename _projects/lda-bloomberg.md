@@ -1,7 +1,7 @@
 ---
 title: 'LDA Topic Modeling for Bloomberg News'
 date: 2023-11-27
-link: /projects/title-generator-lora
+link: https://github.com/robuno/LDA_TopicModeling_for_News
 tags:
   - gensim
   - nltk

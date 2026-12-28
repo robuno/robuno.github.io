@@ -10,6 +10,6 @@ tags:
   - neuroimaging
 ---
 
-A team project at Politecnico di Milano on brain MRI data from about 20 sites, asking whether the thickness of the brain's outer layer differs in autism. [Read the short blog post](/posts/2026/12/abide-autism-brain-mri/).
+A team project at Politecnico di Milano on brain MRI data from about 20 sites, asking whether the thickness of the brain's outer layer differs in autism. [Read the short blog post](/posts/2026/06/abide-autism-brain-mri/).
 
 [Github Repo](https://github.com/robuno/AppliedStatsABIDE)

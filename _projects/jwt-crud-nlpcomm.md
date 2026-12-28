@@ -11,6 +11,6 @@ tags:
   - spring security
 ---
 
-Topic Modeling for Bloomberg Quint News Dataset. Live plots and coherence score & perplexity metrics are also included!
+A social media platform for the Turkish NLP community, with JWT authentication, a Java Spring Boot backend, a React frontend and MySQL.
 [Backend Repo](https://github.com/robuno/JWT-crud-NLPcomm-backend)
 [Frontend Repo](https://github.com/robuno/JWT-crud-NLPcomm-frontend)
