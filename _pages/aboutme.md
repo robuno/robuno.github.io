@@ -18,9 +18,9 @@ My Research Interests:
 - **ML for Social Good:** Applying ML & NLP tools and methods to address social issues and improve public well-being. Developing models and systems in the intersection of computational social sciences, natural sciences, and machine learning. <span style="color:darkgray">For example, I worked on an [applied statistics project](https://github.com/robuno/AppliedStatsABIDE) analyzing multi-site brain MRI data (ABIDE) to study cortical thickness differences in autism.</span>
 
 
-:dart: **I am currently seeking graduate positions & research assistant roles with scholarship!** These days, I'm trying to complete (I finished most of the parts, including transformers) [Stanford CS224N NLP course](https://www.youtube.com/watch?v=PLryWeHPcBs&list=PLoROMvodv4rMFqRtEuo6SGjY4XbRIVRd4), and [D. Jurafsky's Speech and Language Processing course](https://web.stanford.edu/~jurafsky/slp3/), refreshing ML knowledge with [Probabilistic Machine Learning](https://probml.github.io/pml-book/book1.html) book by K.Murphy.
+:dart: **I am eager to work on research projects!** These days, I'm trying to complete (I finished most of the parts, including transformers) [Stanford CS224N NLP course](https://www.youtube.com/watch?v=PLryWeHPcBs&list=PLoROMvodv4rMFqRtEuo6SGjY4XbRIVRd4), refreshing ML knowledge with [Probabilistic Machine Learning](https://probml.github.io/pml-book/book1.html) book by K.Murphy, and reading [An Illustrated Guide to AI Agents](https://www.oreilly.com/library/view/an-illustrated-guide/9798341662681/) by M. Grootendorst and J. Alammar.
 
-Apart from my work on machine learning, I also develop projects on web technologies. I was intern at [ASELSAN](https://www.aselsan.com/en). Currently, I provide full stack web solutions and CMS integration services as a freelance developer. You can check my [CV](https://robuno.github.io/files/Resume_Unat.pdf) to view more detailed working & research experince. Feel free to contact me via mail or any social media channel! 
+Apart from my work on machine learning, I also develop projects on web technologies. I was intern at [ASELSAN](https://www.aselsan.com/en). I have also provided full stack web solutions and CMS integration services, and took part in building machine learning-supported systems. You can check my [CV](https://robuno.github.io/files/Resume_Unat.pdf) to view more detailed working & research experince. Feel free to contact me via mail or any social media channel! 
 
 
 :heavy_exclamation_mark:_<ins>This blog is still in development and I am trying to add content in my free time. Therefore, you may see some blank/uncompleted pages or content. In any cases, you can contact me via e-mail. More details about me can be found on my social media accounts and [about me](https://robuno.github.io/bio/) page.</ins>_
@@ -28,9 +28,11 @@ Apart from my work on machine learning, I also develop projects on web technolog
 News
 ======
 
-<!-- * :tada: **<ins>October 2025,</ins>**  I started my Computer Science and Engineering Master's @[POLIMI](https://www.polimi.it/en)! -->
+* :tada: **<ins>August 2026,</ins>**  I started studying Computing Sciences and Electrical Engineering at [Tampere University](https://www.tuni.fi/en)!
 
-<!-- * :tada: **<ins>May 2025,</ins>**  I am accepted to Erasmus Mundus Joint Master's Program ([EMJM Imaging](https://www.emjm-imaging.eu)) with scholarship! -->
+* :tada: **<ins>September 2025,</ins>**  I started my Master's in Computer Science and Engineering at [Politecnico di Milano](https://www.polimi.it/en)!
+
+* :tada: **<ins>May 2025,</ins>**  I was selected for the Erasmus Mundus Joint Master's Program [EMJM Imaging](https://www.emjm-imaging.eu) with a scholarship!
 
 * :tada: **<ins>September 2024,</ins>**  [SplitOut](https://doi.org/10.1007/978-981-97-8016-7_6) is presented @CANS 2024 (Cambridge,UK)!
 
