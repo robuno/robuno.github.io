@@ -8,14 +8,14 @@ redirect_from:
   - /about.html
 ---
 
-I just graduated as valedictorian from Department of Computer Engineering, Kadir Has University! I am highly interested in machine learning & DL, specifically NLP and private ML Systems. Previously, I conducted research at [Cryptography, Security, and Privacy Research Group](https://crypto.ku.edu.tr/) on Privacy-Preserving Machine Learning (PPML). 
+I graduated as valedictorian from Department of Computer Engineering, Kadir Has University! I am highly interested in machine learning & DL, specifically computer vision and private ML Systems. Previously, I conducted research at [Cryptography, Security, and Privacy Research Group](https://crypto.ku.edu.tr/) on Privacy-Preserving Machine Learning (PPML). 
 
 My Research Interests:
 
-- **Privacy and Security in Machine Learning:** Working on adversarial attacks, discovering security threats such as backdoor and,inference attacks, investigation of out-of-distribution data, explainability. <span style="color:darkgray">I have [published paper](https://arxiv.org/abs/2302.08618) in this field.</span>
-- **Natural Language Processing:** Working on aligning and evaluating LLMs to create trustworthy and safe NLP tools. Besides, investigating explainability and reliability of LMs, training/finetuning of LMs, personalization and development of AI Agents.
-- **Intersection and Privacy and LMs:** Focusing on the intersection of privacy and language models (LMs), examining vulnerabilities, adversarial attacks, privacy-preserving techniques, and strategies to mitigate data privacy risks.
-- **NLP & ML for Social Good:** Applying ML & NLP tools and methods to address social issues and improve public well-being. Developing models and systems in the intersection of computational social sciences and machine learning.
+- **Machine Learning Interpretability:** Working on the mechanistic interpretability of vision models with sparse autoencoders (SAEs). My current paper studies how compression techniques such as quantization affect the features that SAEs identify, and how well feature-survival metrics capture these effects. <span style="color:darkgray">(Under review.)</span>
+- **Computer Vision:** Working on deep learning models for image analysis, including medical imaging tasks such as breast cancer detection from multi-view mammograms, and the explainability of these models.
+- **Privacy and Security in Machine Learning:** Working on adversarial attacks, discovering security threats such as backdoor and inference attacks, investigation of out-of-distribution data, explainability. <span style="color:darkgray">I have [published paper](https://arxiv.org/abs/2302.08618) in this field.</span>
+- **ML for Social Good:** Applying ML & NLP tools and methods to address social issues and improve public well-being. Developing models and systems in the intersection of computational social sciences, natural sciences, and machine learning. <span style="color:darkgray">For example, I worked on an [applied statistics project](https://github.com/robuno/AppliedStatsABIDE) analyzing multi-site brain MRI data (ABIDE) to study cortical thickness differences in autism.</span>
 
 
 :dart: **I am currently seeking graduate positions & research assistant roles with scholarship!** These days, I'm trying to complete (I finished most of the parts, including transformers) [Stanford CS224N NLP course](https://www.youtube.com/watch?v=PLryWeHPcBs&list=PLoROMvodv4rMFqRtEuo6SGjY4XbRIVRd4), and [D. Jurafsky's Speech and Language Processing course](https://web.stanford.edu/~jurafsky/slp3/), refreshing ML knowledge with [Probabilistic Machine Learning](https://probml.github.io/pml-book/book1.html) book by K.Murphy.
